@@ -1,6 +1,6 @@
 # ML Analog Ensemble for Severe-Weather Gust Forecasting
 
-**Question.** Can analog-ensemble methods beat raw numerical weather prediction (NWP) for forecasting severe wind gusts, and does a learned similarity space help when the archive gets longer? **Answer.** Yes to the first — every analog method beats raw NWP by a wide margin in both regimes — and no, not as configured, to the second: the simplest 4-D analog search stays best, and the learned spaces do not overtake it even on 8 years 10 months of data.
+**Question.** Can analog-ensemble methods beat raw numerical weather prediction (NWP) for forecasting severe wind gusts, and does a learned similarity space help when the archive gets longer? **Answer.** Yes to the first every analog method beats raw NWP by a wide margin in both regimes and no, not as configured, to the second: the simplest 4-D analog search stays best, and the learned spaces do not overtake it even on 8 years 10 months of data.
 
 ## Dataset
 
